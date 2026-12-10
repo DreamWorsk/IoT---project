@@ -1,0 +1,31 @@
+# Виртуальное окружение — обязательно
+venv/
+.venv/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Секреты и конфиги
+.env
+*.env
+config.local.*
+
+# Логи и временные файлы
+*.log
+face_recognition.log
+capture_flag.txt
+
+# Тестовые изображения
+face1.jpg
+face2.jpg
+test_deepface.py
+
+# IDE
+.idea/
+.vscode/    
+data/
+students/
+uploads/
+debug_faces/
